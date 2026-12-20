@@ -1,8 +1,5 @@
 # EventHive — Event Booking Database
 
-**Batch 8 · Assignment 3 · PostgreSQL**  
-**Assignment released:** December 18, 2026  
-**Submission deadlines:** 60 marks — December 20, 2026, 11:59 PM · 50 marks — December 21, 2026, 11:59 PM · 30 marks — December 22, 2026 to January 10, 2027, 11:59 PM
 
 ## Project Overview
 
