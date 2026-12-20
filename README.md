@@ -98,9 +98,11 @@ Stores each booking and connects a user with an event. A user can book the same 
 
 The Entity Relationship Diagram must show the three tables, their fields and PostgreSQL data types, primary keys, foreign keys, constraints, and the labelled relationships above.
 
-**DrawSQL view link:** _Add the public DrawSQL diagram URL here before final submission._
+**ERD link:** [Open the EventHive ERD Google Drive folder](https://drive.google.com/drive/folders/1KJ2euoGNwE_tpTJrC0JNE-We1DrIPyC3?usp=sharing)
 
-> The assignment asks for a direct, viewable DrawSQL link. Replace this line with the diagram's public share URL. A Google Drive folder or an exported screenshot is not a replacement for the required DrawSQL link.
+This is the same shared folder used for the Viva videos. Make sure the EventHive ERD file is inside this folder and that the folder is accessible to anyone with the link.
+
+> Assignment note: the instructions specifically request a public DrawSQL view link. This Google Drive folder link is included as requested, but it may not satisfy that separate DrawSQL-link requirement.
 
 ---
 
