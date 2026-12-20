@@ -2,7 +2,7 @@
 
 **Batch 8 · Assignment 3 · PostgreSQL**  
 **Assignment released:** December 18, 2026  
-**Submission deadline:** December 20, 2026, 11:59 PM (60 marks)
+**Submission deadlines:** 60 marks — December 20, 2026, 11:59 PM · 50 marks — December 21, 2026, 11:59 PM · 30 marks — December 22, 2026 to January 10, 2027, 11:59 PM
 
 ## Project Overview
 
@@ -69,11 +69,11 @@ All fields are required. Primary keys use generated IDs.
 
 ## Table Relationships
 
-| Relationship | Cardinality | Description |
-| --- | --- | --- |
-| Users → Events | 1:N | One organizer can organize multiple events; each event has one organizer. |
-| Users → Bookings | 1:N | One user can make multiple bookings; each booking belongs to one user. |
-| Events → Bookings | 1:N | One event can have multiple bookings; each booking belongs to one event. |
+| Relationship | Forward | Reverse | Description |
+| --- |:---:|:---:| --- |
+| Users → Events | 1:N | N:1 | One organizer can organize multiple events; each event has one organizer. |
+| Users → Bookings | 1:N | N:1 | One user can make multiple bookings; each booking belongs to one user. |
+| Events → Bookings | 1:N | N:1 | One event can have multiple bookings; each booking belongs to one event. |
 
 The `bookings` table resolves the **M:N relationship** between users and events: a user can book many events, and an event can be booked by many users.
 
@@ -87,7 +87,7 @@ The four queries are available in [`queries.sql`](./queries.sql).
 
 ### Query 1 — Booking History (`INNER JOIN`)
 
-Joins `bookings`, `users`, and `events) to show every booking with the user's name and event details. Confirmed and cancelled bookings are included, ordered by booking ID.
+Joins `bookings`, `users`, and `events` to show every booking with the user's name and event details. Confirmed and cancelled bookings are included, ordered by booking ID.
 
 **Output:** `booking_id`, `attendee_name`, `event_id`, `event_title`, `tickets_booked`, `total_price`, `status`.
 
